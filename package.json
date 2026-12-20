@@ -1,0 +1,33 @@
+{
+  "name": "bizpilot-saas",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "cf:preview": "opennextjs-cloudflare build && opennextjs-cloudflare preview",
+    "cf:deploy": "opennextjs-cloudflare build && opennextjs-cloudflare deploy",
+    "cf:upload": "opennextjs-cloudflare build && opennextjs-cloudflare upload"
+  },
+  "type": "module",
+  "dependencies": {
+    "@el-gladiador/liquid-glass-react": "^0.1.1",
+    "@opennextjs/cloudflare": "^1.21.2",
+    "liquid-ripple": "^0.1.1",
+    "lucide-react": "^0.468.0",
+    "next": "^16.0.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "engines": {
+    "node": ">=20.9.0"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.12",
+    "@types/react": "19.3.4",
+    "typescript": "7.1.2",
+    "wrangler": "^4.176.0"
+  }
+}
+

@@ -1,0 +1,61 @@
+* { box-sizing: border-box; }
+body { margin: 0; background: #000000; color: #272326; font-family: Arial, Helvetica, sans-serif; }
+button, input, textarea, select { font: inherit; }
+
+.auth-page, .profile-page { min-height: 100vh; padding: 32px 20px; display: grid; place-items: center; color: #18181b; background: radial-gradient(ellipse at 20% 5%, #f2e8ff 0%, transparent 42%), radial-gradient(ellipse at 95% 95%, #e3f0ff 0%, transparent 40%), #f7f8fc; font-family: Arial, Helvetica, sans-serif; }
+.auth-card, .profile-card { width: min(100%, 460px); padding: 42px; border: 1px solid #e4e4e7; border-radius: 22px; background: #fff; box-shadow: 0 20px 60px #18181b0c; }
+.auth-brand { color: #18181b; text-decoration: none; font-size: 25px; font-weight: 750; letter-spacing: -1.5px; }
+.auth-brand span { color: #7c3aed; }
+.auth-eyebrow { margin: 34px 0 9px; color: #7c3aed; font-size: 11px; font-weight: 700; letter-spacing: 1.4px; }
+.auth-card h1, .profile-card h1 { margin: 0; font-size: clamp(27px, 5vw, 34px); letter-spacing: -1.2px; }
+.auth-intro { margin: 9px 0 28px; color: #71717a; line-height: 1.55; }
+.auth-form { display: grid; gap: 10px; }
+.auth-form label { margin-top: 7px; color: #3f3f46; font-size: 13px; font-weight: 650; }
+.auth-form input { width: 100%; min-height: 46px; padding: 11px 13px; border: 1px solid #d4d4d8; border-radius: 10px; background: #fff; color: #18181b; outline: none; }
+.auth-form input:focus-visible { border-color: #7c3aed; box-shadow: 0 0 0 3px #7c3aed24; }
+.auth-form input[readonly] { background: #f4f4f5; color: #52525b; }
+.auth-hint { margin: 0; color: #71717a; font-size: 12px; line-height: 1.5; }
+.auth-submit { width: 100%; min-height: 48px; margin-top: 10px; border: 0; border-radius: 10px; color: #fff; background: #5b21b6; font-weight: 700; cursor: pointer; }
+.auth-submit:hover:not(:disabled) { background: #4c1d95; }
+.auth-submit:focus-visible, .profile-logout:focus-visible { outline: 3px solid #a78bfa; outline-offset: 3px; }
+.auth-submit:disabled { opacity: .6; cursor: wait; }
+.auth-switch { margin: 22px 0 0; color: #52525b; text-align: center; font-size: 13px; }
+.auth-switch a, .auth-error a { color: #5b21b6; font-weight: 700; }
+.auth-security { margin: 24px 0 0; padding-top: 16px; border-top: 1px solid #e4e4e7; color: #71717a; font-size: 11px; line-height: 1.5; text-align: center; }
+.auth-error { margin: 4px 0; padding: 11px 12px; border: 1px solid #fecaca; border-radius: 9px; color: #991b1b; background: #fef2f2; font-size: 13px; line-height: 1.5; }
+.auth-success { margin: 0; color: #166534; font-size: 13px; }
+.profile-page { display: block; padding: 28px max(20px, calc((100vw - 980px) / 2)); }
+.profile-page > header { display: flex; justify-content: space-between; align-items: center; gap: 16px; }
+.profile-back { color: #52525b; font-size: 13px; font-weight: 600; }
+.profile-card { margin: 48px auto; width: min(100%, 580px); }
+.profile-card .auth-eyebrow { margin-top: 0; }
+.profile-workspace { margin: 24px 0 10px; padding: 15px; display: grid; gap: 5px; border: 1px solid #e4e4e7; border-radius: 12px; background: #fafafa; }
+.profile-workspace span { color: #71717a; font-size: 12px; }
+.profile-workspace strong { color: #27272a; }
+.profile-session { margin-top: 30px; padding-top: 22px; display: flex; align-items: center; justify-content: space-between; gap: 16px; border-top: 1px solid #e4e4e7; }
+.profile-session strong { font-size: 14px; }
+.profile-session p { margin: 5px 0 0; color: #71717a; font-size: 12px; line-height: 1.5; }
+.profile-logout { flex: none; padding: 10px 14px; border: 1px solid #fecaca; border-radius: 9px; color: #991b1b; background: #fff; font-weight: 650; cursor: pointer; }
+.profile-logout:disabled { opacity: .55; cursor: wait; }
+@media (max-width: 520px) { .auth-card, .profile-card { padding: 28px 22px; } .profile-session { align-items: flex-start; flex-direction: column; } }
+
+/*
+ * Global crystal-glass settings.
+ * Change these values to update dashboard glass surfaces everywhere:
+ * --crystal-blur, --crystal-saturate, --crystal-tint,
+ * --crystal-border-color, --crystal-shadow, --crystal-radius.
+ * The header and LiquidNavbar are not connected to these variables.
+ */
+:root {
+  --crystal-blur: 5px;
+  --crystal-saturate: 1.1;
+  --crystal-tint: rgba(249, 249, 249, 0.073);
+  --crystal-border-width: 1px;
+  --crystal-border-color: rgba(255, 255, 255, 0.08);
+  --crystal-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.08), inset 0 1px 0 rgba(255, 255, 255, 0.15), 0 12px 32px rgba(0, 0, 0, 0.052);
+  --crystal-radius: 24px;
+  --crystal-shine: linear-gradient(210deg, rgba(255, 255, 255, 0.049) 0%, rgba(255, 255, 255, 0) 45%);
+  --crystal-shine-edge: inset -0.5px 0.866px 0 rgba(255, 255, 255, 0.229);
+  --crystal-reduced-tint: rgba(255, 255, 255, 0.92);
+}
+

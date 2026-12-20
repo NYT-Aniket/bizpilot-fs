@@ -1,4 +1,4 @@
-# BizPilot â€” Business operations frontend
+# BizPilot — Business operations frontend
 
 BizPilot's frontend workspace. Business data and actions come from the backend API; the frontend does not generate or persist sample business records.
 
@@ -69,9 +69,9 @@ The Express API issues an HttpOnly session cookie and a session-bound CSRF token
 
 ## Libraries
 
-- Next.js App Router and React â€” application framework.
-- lucide-react â€” icons only.
-- CSS â€” layout, cards, glass blur, animated background and chart.
+- Next.js App Router and React — application framework.
+- lucide-react — icons only.
+- CSS — layout, cards, glass blur, animated background and chart.
 - Optional: React Bits (https://reactbits.dev/) for an isolated decorative background later, or Recharts for advanced data charts. Neither is required or included. The current background is CSS, not WebGL, to keep the code approachable and lightweight.
 
 ## Verification
